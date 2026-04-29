@@ -1,0 +1,10 @@
+## Gfaerny
+## My helix editor config
+theme = "vim_dark_high_contrast"
+
+[keys.insert]
+"C-ret" = ["normal_mode", ":format", "insert_mode"]
+
+[keys.normal]
+"C-ret" = ":format"
+
